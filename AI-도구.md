@@ -19,7 +19,7 @@ AltKey의 AI 도구는 상단바 버튼이나 레이아웃의 `Ai` 액션을 통
 6. 필요하면 **API 키**를 입력합니다.
 7. **연결 테스트**를 눌러 확인합니다.
 
-![AI 도구 설정](images/AltKey_SettingsWindow_05_AI도구.png)
+![AI 도구 설정](AltKey_Settings_05_AITools.png)
 
 ## 기본 프롬프트란?
 
@@ -41,7 +41,7 @@ AltKey의 AI 도구는 상단바 버튼이나 레이아웃의 `Ai` 액션을 통
 2. `AI 도구` 탭
 3. `긴 한글 프롬프트 편집기 열기`
 
-![AI 프롬프트 편집기](images/AltKey_Tools_04_AI프롬프트편집기.png)
+![AI 프롬프트 편집기](AltKey_Tools_04_AIPromptEditor.png)
 
 이 편집기에서 저장하면 설정 창과 메인 앱에 즉시 반영됩니다.
 
