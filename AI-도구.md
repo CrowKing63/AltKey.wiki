@@ -39,7 +39,7 @@ AI는 두 가지 백엔드로 돌릴 수 있습니다.
 5. 필요하면 **API 키**를 입력합니다.
 6. **연결 테스트**를 눌러 확인합니다.
 
-![AI 도구 설정](AltKey_Settings_05_AITools.png)
+![AI 도구 설정](AltKey_Settings_06_AITools.png)
 
 ## 프리셋과 커스텀 프롬프트
 
